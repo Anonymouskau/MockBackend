@@ -1,0 +1,11 @@
+{
+  "id": "patient_123",
+  "name": "John Doe",
+  "pronouns": "he/him",
+  "email": "john@example.com",
+  "background": "Patient background information",
+  "medical_history": "Previous medical conditions",
+  "family_history": "Family medical history",
+  "social_history": "Social history information",
+  "previous_treatment": "Previous treatments"
+}

@@ -1,0 +1,10 @@
+
+services:
+  medinote-mock-backend:
+    build: .
+    container_name: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped

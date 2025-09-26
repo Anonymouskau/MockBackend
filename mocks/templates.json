@@ -1,0 +1,15 @@
+{
+  "success": true,
+  "data": [
+    {
+      "id": "template_123",
+      "title": "New Patient Visit",
+      "type": "default"
+    },
+    {
+      "id": "template_456",
+      "title": "Follow-up Visit",
+      "type": "predefined"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "patients": [
+    {
+      "id": "patient_123",
+      "name": "John Doe"
+    }
+  ]
+}
